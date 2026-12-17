@@ -15,7 +15,7 @@
 **University of Engineering and Technology, Lahore**
 
 👨‍💻 All of my projects are available at  
-[zubairdeveloper.tech](https://zubairdeveloper.tech)
+[zubair's Portfolio](https://zubair-dev-alpha.vercel.app/)
 
 📫 How to reach me:  
 **zubairjaved1014@gmail.com**
